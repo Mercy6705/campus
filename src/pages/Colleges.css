@@ -1,0 +1,199 @@
+/* Colleges.css */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.table th, .table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.table th {
+  background-color: #0a6f44; /* dark green header */
+  color: white;
+  text-align: left;
+}
+
+.table tr:nth-child(even) {
+  background-color: #d4f4dd; /* light green rows */
+}
+
+.table tr:hover {
+  background-color: #ffb74d; /* orange highlight on hover */
+}
+
+/* Up/Down buttons and Add */
+.table button {
+  padding: 2px 6px;
+  margin-left: 3px;
+  background-color: #0a6f44;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.table button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+.table button:hover:not(:disabled) {
+  background-color: #0e8c56;
+}
+
+/* Filter dropdowns */
+.table select {
+  width: 100%;
+  padding: 4px;
+  font-size: 12px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+/* Small dropdown style */
+.small-dropdown {
+  width: 100%;
+  padding: 2px;
+  font-size: 12px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  background-color: #fff;
+}
+/* --- Header small dropdown controls --- */
+.th-has-filter {
+  position: relative;
+  white-space: nowrap;
+}
+.th-has-filter .th-text {
+  vertical-align: middle;
+}
+
+/* make sure header tiny button doesn't inherit table's big green button style */
+.table th .hdr-filter-btn {
+  margin-left: 6px;
+  padding: 2px 6px;
+  font-size: 12px;
+  line-height: 1;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  color: #333;
+  cursor: pointer;
+}
+.table th .hdr-filter-btn:hover {
+  background: #f3f3f3;
+}
+
+/* dropdown menu under header */
+.hdr-filter-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 50;
+  min-width: 160px;
+  max-height: 240px;
+  overflow: auto;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+  padding: 4px 0;
+}
+
+.hdr-filter-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 6px 10px;
+  font-size: 12px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.hdr-filter-item:hover {
+  background: #d4f4dd; /* match your light green */
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+  color: black; /* font color for table */
+}
+
+.table th,
+.table td {
+  border: 1px solid #ccc;
+  padding: 6px 10px;
+  text-align: left;
+  color: black; /* font color for cells */
+}
+
+.table th {
+  background-color: #f0f0f0;
+  position: relative;
+  color: black; /* font color for header */
+}
+
+.th-has-filter {
+  position: relative;
+  color: black;
+}
+
+.th-text {
+  display: inline-block;
+  margin-right: 5px;
+  color: black;
+}
+
+.hdr-filter-btn {
+  background: #e0e0e0;
+  border: none;
+  cursor: pointer;
+  padding: 2px 6px;
+  font-size: 12px;
+  color: black; /* font color for filter button */
+}
+
+.hdr-filter-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  border: 1px solid #ccc;
+  z-index: 10;
+  min-width: 180px;
+  padding: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  color: black; /* font color inside dropdown menu */
+}
+
+.hdr-filter-item {
+  margin-bottom: 5px;
+  font-size: 12px;
+  color: black; /* font color for each filter item */
+}
+
+.hdr-filter-inputs {
+  display: flex;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.hdr-filter-inputs input {
+  width: 70px;
+  padding: 2px 4px;
+  font-size: 12px;
+  color: black; /* font color for input text */
+}
+
+.hdr-filter-inputs button {
+  padding: 2px 6px;
+  font-size: 12px;
+  cursor: pointer;
+  color: black; /* font color for clear button */
+}
+

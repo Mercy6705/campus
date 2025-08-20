@@ -1,0 +1,28 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: linear-gradient(to right, #6ed6bd, #8faed0);
+  background-attachment: fixed;
+  background-size: cover;
+  color: #333;
+  overflow-y: scroll; /* Keeps scrollbar visible even if not needed */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app-container {
+  min-height: 100vh; /* Always full height */
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1; /* Pushes footer down */
+}

@@ -1,0 +1,74 @@
+/* Basic page styling */
+.home-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(5px);
+}
+
+.logo h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.logo span {
+  font-size: 1rem;
+  color: #333;
+  margin-left: 10px;
+}
+
+.nav-links a {
+  margin-left: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #ff6a00;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.title-text {
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #ff6a00;
+}
+
+/* Open button */
+.open-button {
+  padding: 15px 40px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  background: #ff6a00;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.open-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}

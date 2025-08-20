@@ -1,0 +1,33 @@
+.dashboard-nav {
+  background-color: #d1d8ff;
+  padding: 12px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  position: sticky;
+  top: 65px; /* your main navbar height */
+  z-index: 999;
+}
+
+.dashboard-nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dashboard-nav ul li a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.dashboard-nav ul li a:hover {
+  background-color: #aab6ff;
+  color: white;
+}
